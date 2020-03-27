@@ -12,9 +12,8 @@ _**2. Invasive Ductal Carcinoma (IDC)**_
 What Is Invasive Ductal Carcinoma?
 The abnormal cancer cells that began forming in the milk ducts have spread beyond the ducts into other parts of the breast tissue. Invasive cancer cells can also spread to other parts of the body. It is also sometimes called infiltrative ductal carcinoma.
 •	IDC is the most common type of breast cancer, making up nearly 70- 80% of all breast cancer diagnoses.
-•	IDC is also the type of breast cancer that can most commonly affects men.
+•	IDC is also the type of breast cancer that can most commonly affect men.
  
-________________________________________
 What Is The Difference Between Invasive Ductal Carcinoma (IDC) And Ductal Carcinoma In Situ (DCIS)?
  
 DCIS means the cancer is still contained in the milk duct and has not invaded any other area. IDC is cancer that began growing in the duct and is invading the surrounding tissue. Cancer staging done by a physician, along with a physical exam and medical history can help identify the best treatment options.
@@ -22,21 +21,21 @@ DCIS means the cancer is still contained in the milk duct and has not invaded an
 ________________________________________
 _**3. Triple Negative Breast Cancer**_
 What Is Triple Negative Breast Cancer?
-A diagnosis of triple negative breast cancer means that the three most common types of receptors known to fuel most breast cancer growth–estrogen, progesterone, and the HER-2/neu gene– are not present in the cancer tumor.  This means that the breast cancer cells have tested negative for hormone epidermal growth factor receptor 2 (HER-2), estrogen receptors (ER), and progesterone receptors (PR).  
+A diagnosis of triple-negative breast cancer means that the three most common types of receptors known to fuel most breast cancer growth–estrogen, progesterone, and the HER-2/neu gene– are not present in the cancer tumor.  This means that the breast cancer cells have tested negative for hormone epidermal growth factor receptor 2 (HER-2), estrogen receptors (ER), and progesterone receptors (PR).  
  
-Since the tumor cells lack the necessary receptors, common treatments like hormone therapy and drugs that target estrogen, progesterone, and HER-2 are ineffective. Using chemotherapy to treat triple negative breast cancer is still an effective option. In fact, triple negative breast cancer may respond even better to chemotherapy in the earlier stages than many other forms of cancer.
+Since the tumor cells lack the necessary receptors, common treatments like hormone therapy and drugs that target estrogen, progesterone, and HER-2 are ineffective. Using chemotherapy to treat triple-negative breast cancer is still an effective option. In fact, triple-negative breast cancer may respond even better to chemotherapy in the earlier stages than many other forms of cancer.
 
 Who Is At Risk For Triple Negative Breast Cancer?
  
-Triple negative breast cancer occurs in about 10-20% of diagnosed breast cancers and is more likely to affect younger people, African Americans, Hispanics, and/or those with a BRCA1 gene mutation.
+Triple-negative breast cancer occurs in about 10-20% of diagnosed breast cancers and is more likely to affect younger people, African Americans, Hispanics, and/or those with a BRCA1 gene mutation.
 What Is The Prognosis For Triple Negative Breast Cancer?
-Triple negative breast cancer can be more aggressive and difficult to treat.  Also, the cancer is more likely to spread and recur.  The stage of breast cancer and the grade of the tumor will influence your prognosis.
+Triple-negative breast cancer can be more aggressive and difficult to treat.  Also, the cancer is more likely to spread and recur.  The stage of breast cancer and the grade of the tumor will influence your prognosis.
 
 ________________________________________
 _**4. Inflammatory Breast Cancer (IBC)**_
 What Is Inflammatory Breast Cancer (IBC)?
 
-Inflammatory breast cancer is an an aggressive and fast growing breast cancer in which cancer cells infiltrate the skin and lymph vessels of the breast. It often produces no distinct tumor or lump that can be felt and isolated within the breast.  But when the lymph vessels become blocked by the breast cancer cells, symptoms begin to appear.
+Inflammatory breast cancer is an aggressive and fast-growing breast cancer in which cancer cells infiltrate the skin and lymph vessels of the breast. It often produces no distinct tumor or lump that can be felt and isolated within the breast.  But when the lymph vessels become blocked by the breast cancer cells, symptoms begin to appear.
 
 What Are The Symptoms Of Inflammatory Breast Cancer?
  
@@ -45,7 +44,7 @@ Early IBC symptoms may include persistent itching and the appearance of a rash o
 How Is Inflammatory Breast Cancer Diagnosed And Treated?
  
 A diagnosis of inflammatory breast cancer is classified as Stage 3 breast cancer and is diagnosed through your physician’s clinical judgment and a biopsy. Typically, IBC grows rapidly and requires aggressive treatment. Most oncologists recommend both local treatment of the affected breast and systemic treatment (whole body treatment), which may include chemotherapy.
-Surgery, radiation therapy, chemotherapy and hormone treatments may be included in the regimen. With aggressive treatment, the survival rate for inflammatory breast cancer patients has improved significantly in recent years.
+Surgery, radiation therapy, chemotherapy, and hormone treatments may be included in the regimen. With aggressive treatment, the survival rate for inflammatory breast cancer patients has improved significantly in recent years.
 
 ________________________________________
 _**5. Metastatic Breast Cancer**_
@@ -90,20 +89,20 @@ If you notice these symptoms, be sure you talk with your physician.  They could 
 ________________________________________
 _**6. Breast Cancer During Pregnancy**_
 Can A Woman Get Breast Cancer During Pregnancy?
-It is possible to be diagnosed with breast cancer during pregnancy, although it is rare and the breast cancer is not caused by the pregnancy. Women who are diagnosed with breast cancer during pregnancy have tremendous additional strain due to concern for the safety of the unborn child. It can be a traumatic and extremely difficult situation, but there is still hope for both mother and child, thanks to the many treatment options available.
-If you are pregnant and have been diagnosed, be sure to communicate carefully with your obstetric care team as well as your oncology team, and it never hurts to verify that they have open communication with each other. Your medical team will take extra care in designing the treatment plan that best controls the breast cancer while protecting your unborn child.
+It is possible to be diagnosed with breast cancer during pregnancy, although it is rare and breast cancer is not caused by the pregnancy. Women who are diagnosed with breast cancer during pregnancy have tremendous additional strain due to concern for the safety of the unborn child. It can be a traumatic and extremely difficult situation, but there is still hope for both mother and child, thanks to the many treatment options available.
+If you are pregnant and have been diagnosed, be sure to communicate carefully with your obstetric care team as well as your oncology team, and it never hurts to verify that they have open communication with each other. Your medical team will take extra care in designing the treatment plan that best controls breast cancer while protecting your unborn child.
 
 
 What Cancer Treatments Are Safest During Pregnancy?
 Your treatment plan will depend on the size of the tumor, its location, and the term of your pregnancy. As with women who are not pregnant, surgery is usually the first step for treating early-stage breast cancer. Surgery during pregnancy can be safely performed with little risk to your unborn child, so your medical team will most likely proceed by removing the lump with a lumpectomy or mastectomy, and possibly some lymph nodes from under the arm.
 Chemotherapy may be a treatment option, depending on your cancer type and the stage of your pregnancy. The effects of hormone therapy on unborn children is not entirely understood. Because of this, if hormone therapy is prescribed, it will most likely be used only after the baby is born.
-Although the cancer itself cannot spread to and harm the unborn child, sometimes the best treatment plan for the mother may put the unborn child at risk. These decisions will require the expertise and consultation between your obstetrician, surgeon, medical oncologist, and radiation oncologist. You will also need the emotional support of family and friends and may benefit from the professional assistance of a skilled counselor or psychologist.
+Although cancer itself cannot spread to and harm the unborn child, sometimes the best treatment plan for the mother may put the unborn child at risk. These decisions will require the expertise and consultation between your obstetrician, surgeon, medical oncologist, and radiation oncologist. You will also need the emotional support of family and friends and may benefit from the professional assistance of a skilled counselor or psychologist.
 
 ________________________________________
 _**7. Other Types**_
 Although by far, the most common breast cancer type is ductal carcinoma in situ (DCIS), there are other types that are less commonly seen.
 Medullary Carcinoma
-Medullary carcinoma accounts for 3-5% of all breast cancer types.  The tumor usually shows up on a mammogram, but does not always feel like a lump.  At times, it feels like a spongy change of breast tissue.
+Medullary carcinoma accounts for 3-5% of all breast cancer types.  The tumor usually shows up on a mammogram but does not always feel like a lump.  At times, it feels like a spongy change of breast tissue.
 Tubular Carcinoma
 Making up about 2% of all breast cancer diagnosis, tubular carcinoma cells have a distinctive tubular structure when viewed under a microscope. It is usually found through a mammogram and is a collection of cells that can feel like a spongy area of breast tissue rather than a lump. Typically this type of breast cancer is found in women aged 50 and above and usually responds well to hormone therapy.
 Mucinous Carcinoma (Colloid)
