@@ -58,7 +58,7 @@ The spread of cancer usually happens through one or more of the following steps:
 •	Migration through circulation. Cancer cells are carried by the lymph system and the bloodstream to other parts of the body.
 •	Cancer cells lodge in capillaries. Cancer cells stop moving as they are lodged in capillaries at a distant location and divide and migrate into the surrounding tissue.
 •	New small tumors grow. Cancer cells form small tumors at the new location (called micrometastases.)
-________________________________________
+
 What Are The Symptoms Of Metastatic Breast Cancer?
 The symptoms may vary, depending on how far your breast cancer has spread and what type of tissue the new cancer growth has invaded. All symptoms should be reported to your physician.
  
