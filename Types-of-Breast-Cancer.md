@@ -4,7 +4,8 @@ Ductal carcinoma in situ (DCIS) is a non-invasive cancer where abnormal cells ha
  
 What does the term, “in situ” mean?
 The earliest stages of cancers are called “carcinoma in situ.” Carcinoma means “cancer” and in situ means “in the original place.”
- 
+
+
 _**2. Invasive Ductal Carcinoma (IDC)**_
 What Is Invasive Ductal Carcinoma?
 The abnormal cancer cells that began forming in the milk ducts have spread beyond the ducts into other parts of the breast tissue. Invasive cancer cells can also spread to other parts of the body. It is also sometimes called infiltrative ductal carcinoma.
@@ -15,7 +16,8 @@ ________________________________________
 What Is The Difference Between Invasive Ductal Carcinoma (IDC) And Ductal Carcinoma In Situ (DCIS)?
  
 DCIS means the cancer is still contained in the milk duct and has not invaded any other area. IDC is cancer that began growing in the duct and is invading the surrounding tissue. Cancer staging done by a physician, along with a physical exam and medical history can help identify the best treatment options.
- 
+
+
 _**3. Triple Negative Breast Cancer**_
 What Is Triple Negative Breast Cancer?
 A diagnosis of triple negative breast cancer means that the three most common types of receptors known to fuel most breast cancer growth–estrogen, progesterone, and the HER-2/neu gene– are not present in the cancer tumor.  This means that the breast cancer cells have tested negative for hormone epidermal growth factor receptor 2 (HER-2), estrogen receptors (ER), and progesterone receptors (PR).  
@@ -27,7 +29,8 @@ Who Is At Risk For Triple Negative Breast Cancer?
 Triple negative breast cancer occurs in about 10-20% of diagnosed breast cancers and is more likely to affect younger people, African Americans, Hispanics, and/or those with a BRCA1 gene mutation.
 What Is The Prognosis For Triple Negative Breast Cancer?
 Triple negative breast cancer can be more aggressive and difficult to treat.  Also, the cancer is more likely to spread and recur.  The stage of breast cancer and the grade of the tumor will influence your prognosis.
- 
+
+
 _**4. Inflammatory Breast Cancer (IBC)**_
 What Is Inflammatory Breast Cancer (IBC)?
 
@@ -43,7 +46,8 @@ How Is Inflammatory Breast Cancer Diagnosed And Treated?
  
 A diagnosis of inflammatory breast cancer is classified as Stage 3 breast cancer and is diagnosed through your physician’s clinical judgment and a biopsy. Typically, IBC grows rapidly and requires aggressive treatment. Most oncologists recommend both local treatment of the affected breast and systemic treatment (whole body treatment), which may include chemotherapy.
 Surgery, radiation therapy, chemotherapy and hormone treatments may be included in the regimen. With aggressive treatment, the survival rate for inflammatory breast cancer patients has improved significantly in recent years.
- 
+
+
 _**5. Metastatic Breast Cancer**_
 What Is Metastatic Breast Cancer?
 Metastatic breast cancer is also classified as Stage 4 breast cancer.  The cancer has spread to other parts of the body.  This usually includes the lungs, liver, bones or brain.
@@ -83,6 +87,7 @@ Metastasis to the lungs may cause:
 •	Other nonspecific systemic symptoms of metastatic breast cancer can include fatigue, weight loss, and poor appetite, but it’s important to remember these can also be caused by medication or depression.
 If you notice these symptoms, be sure you talk with your physician.  They could be important for getting the treatment you need.
 
+
 _**6. Breast Cancer During Pregnancy**_
 Can A Woman Get Breast Cancer During Pregnancy?
 It is possible to be diagnosed with breast cancer during pregnancy, although it is rare and the breast cancer is not caused by the pregnancy. Women who are diagnosed with breast cancer during pregnancy have tremendous additional strain due to concern for the safety of the unborn child. It can be a traumatic and extremely difficult situation, but there is still hope for both mother and child, thanks to the many treatment options available.
@@ -92,7 +97,8 @@ What Cancer Treatments Are Safest During Pregnancy?
 Your treatment plan will depend on the size of the tumor, its location, and the term of your pregnancy. As with women who are not pregnant, surgery is usually the first step for treating early-stage breast cancer. Surgery during pregnancy can be safely performed with little risk to your unborn child, so your medical team will most likely proceed by removing the lump with a lumpectomy or mastectomy, and possibly some lymph nodes from under the arm.
 Chemotherapy may be a treatment option, depending on your cancer type and the stage of your pregnancy. The effects of hormone therapy on unborn children is not entirely understood. Because of this, if hormone therapy is prescribed, it will most likely be used only after the baby is born.
 Although the cancer itself cannot spread to and harm the unborn child, sometimes the best treatment plan for the mother may put the unborn child at risk. These decisions will require the expertise and consultation between your obstetrician, surgeon, medical oncologist, and radiation oncologist. You will also need the emotional support of family and friends and may benefit from the professional assistance of a skilled counselor or psychologist.
- 
+
+
 _**7. Other Types**_
 Although by far, the most common breast cancer type is ductal carcinoma in situ (DCIS), there are other types that are less commonly seen.
 Medullary Carcinoma
