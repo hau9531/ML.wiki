@@ -109,3 +109,8 @@ Mucinous Carcinoma (Colloid)
 Mucinous carcinoma represents approximately 1% to 2% of all breast cancers. The main differentiating features are mucus production and cells that are poorly defined. It also has a favorable prognosis in most cases.
 Paget Disease Of The Breast Or Nipple
 This condition (also known as mammary Paget disease) is a rare type of cancer affecting the skin of the nipple and often the areola, which is the darker circle of skin around the nipple. Most people with Paget disease evident on the nipple also have one or more tumors inside the same breast; generally either ductal carcinoma in situ or invasive breast cancer (1–3). Paget disease is frequently misdiagnosed at first because the first noticeable symptoms can easily be confused with more common skin conditions affecting the nipple. Like all breast cancers, the prognosis for Paget disease depends on a variety of factors, including the presence or absence of invasive cancer and whether or not it has spread to nearby lymph nodes.
+
+
+References
+National Breast Cancer Foundation, INC.
+https://www.nationalbreastcancer.org/types-of-breast-cancer/
