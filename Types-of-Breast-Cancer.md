@@ -113,4 +113,4 @@ This condition (also known as mammary Paget disease) is a rare type of cancer af
 
 References
 <p><b>National Breast Cancer Foundation, INC.</b></p>
-https://www.nationalbreastcancer.org/types-of-breast-cancer/
+<a>https://www.nationalbreastcancer.org/types-of-breast-cancer/</a>
