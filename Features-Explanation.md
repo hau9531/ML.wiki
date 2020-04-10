@@ -50,7 +50,7 @@ See Figure 6. Plotting these to values on a log scale and measuring the downward
 negative of) an approximation to the fractal dimension. As with all the shape features, a higher value
 corresponds to a less regular contour and thus to a higher probability of malignancy.
 
-10. Texture
+10. Texture :
 The texture of the cell nucleus is measured by finding the variance of the grayscale intensities in the
 component pixels.
 All of the shape features were verified using idealized phantom cells. They were shown to increase as the
