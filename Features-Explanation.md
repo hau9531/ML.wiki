@@ -1,16 +1,15 @@
-1. Radius
+1. Radius : 
 The radius of an individual nucleus is measured by averaging the length of the radial line segments
 defined by the centroid of the snake and the individual snake points.
 
-2. Perimeter
+2. Perimeter : 
 The total distance between the snake points constitutes the nuclear perimeter.
 
-3. Area
+3. Area : 
 The nuclear area is measured simply by counting the number of pixels on the interior of the snake and
 adding one-half of the pixels in the perimeter.
 
-
-4. Compactness
+4. Compactness : 
 Perimeter and area are combined1 to give a measure of the compactness of the cell nuclei using the
 formula perimeter2/area. This dimensionless number is minimized by a circular disk and increases
 with the irregularity of the boundary. However, this measure of shape also increases for elongated cell
@@ -19,12 +18,12 @@ biased upward for small cells because of the decreased accuracy imposed by the d
 We compensate for the fact that no single shape measurement seems to capture the idea of irregular"
 by employing several different shape features.
 
-5. Smoothness
+5. Smoothness : 
 The smoothness of a nuclear contour is quantified by measuring the difference between the length of
 a radial line and the mean length of the lines surrounding it. This is similar to the curvature energy
 computation in the snakes.
 
-6. Concavity
+6. Concavity : 
 Figure 3: Radial Lines Used for Smoothness Computation
 In a further attempt to capture shape information we measure the number and severity of concavities
 or indentations in a cell nucleus. We draw chords between non-adjacent snake points and measure the
@@ -33,18 +32,17 @@ This parameter is greatly affected by the length of these chords, as smaller cho
 concavities. We have chosen to emphasize small indentations, as larger shape irregularities are captured
 by other features.
 
-7. Concave Points
+7. Concave Points : 
 This feature is similar to Concavity but measures only the number, rather than the magnitude, of
 contour concavities.
 
-8. Symmetry
-
+8. Symmetry : 
 In order to measure symmetry, the major axis, or longest chord through the center, is found. We then
 measure the length difference between lines perpendicular to the major axis to the cell boundary in
 both directions. See Figure 5. Special care is taken to account for cases where the major axis cuts the
 cell boundary because of a concavity.
 
-9. Fractal Dimension
+9. Fractal Dimension : 
 The fractal dimension of a cell is approximated using the "coastline approximation" described by
 Mandelbrot.9 The perimeter of the nucleus is measured using increasingly larger 'rulers. As the
 ruler size increases, decreasing the precision of the measurement, the observed perimeter decreases.
